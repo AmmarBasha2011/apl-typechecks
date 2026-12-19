@@ -1,0 +1,20 @@
+{
+  "name": "typechecks",
+  "package": "typechecks",
+  "version": "1.0.0",
+  "title": "مكتبة typechecks للغة APL",
+  "description": "مكتبة typechecks للغة APL. كلمات عربية للغة APL تلف حزمة typechecks.",
+  "entry": "typechecks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typechecks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typechecks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typechecks"
+}
