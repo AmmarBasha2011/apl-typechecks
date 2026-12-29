@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة typechecks للغة APL
 
 مكتبة typechecks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `typechecks`.
